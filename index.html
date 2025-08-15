@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReadUX Learning Hub</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- ====== Navbar ====== -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">ReadUX Learning Hub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categories-section">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== Hero Section ====== -->
+  <section id="home" class="hero d-flex align-items-center">
+    <div class="overlay"></div>
+    <div class="container text-center text-white">
+      <h1 class="display-4 fw-bold">Welcome to ReadUX Learning Hub</h1>
+      <p class="lead">Your one-stop platform for high-quality learning materials and resources about coding.</p>
+      <a href="#featured" class="btn btn-primary btn-lg mt-3">Explore Resources</a>
+    </div>
+  </section>
+
+  <!-- ====== Featured Section ====== -->
+  <section id="featured" class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Featured Resources</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="http://plus.unsplash.com/premium_photo-1661320832191-8e9866f34bc9?w=600&auto=format&fit=crop&q=60" class="card-img-top" alt="W3 Schools">
+            <div class="card-body">
+              <h5 class="card-title">W3 Schools</h5>
+              <p class="card-text">Free, world-class education for anyone, anywhere. Covers multiple subjects with interactive content.</p>
+              <a href="https://www.w3schools.com/" target="_blank" class="btn btn-primary">Visit</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1629757509637-7c99379d6d26?w=600&auto=format&fit=crop&q=60" class="card-img-top" alt="Geeks for Geeks">
+            <div class="card-body">
+              <h5 class="card-title">Geeks for Geeks</h5>
+              <p class="card-text">Learn from top universities and companies worldwide with flexible online courses.</p>
+              <a href="https://www.geeksforgeeks.org/" target="_blank" class="btn btn-primary">Visit</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="card-img-top" alt="Free Code Camp">
+            <div class="card-body">
+              <h5 class="card-title">Free Code Camp</h5>
+              <p class="card-text">Access high-quality courses from the world’s best universities, 100% free.</p>
+              <a href="https://www.freecodecamp.org/" target="_blank" class="btn btn-primary">Visit</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Categories Section ====== -->
+  <section id="categories-section" class="bg-secondary text-white py-5">
+    <div class="container">
+      <h2 class="mb-4 text-center">Categories</h2>
+      <div id="categories" class="mb-4">
+        <h4>Category Listings</h4>
+        <ul>
+          <li>CSS</li>
+          <li>Bootstrap</li>
+          <li>JavaScript</li>
+          <li>HTML</li>
+        </ul>
+      </div>
+      <div id="resources">
+        <h4>Sample Resources</h4>
+        <ul>
+          <li>W3 Schools</li>
+          <li>Geeks for Geeks</li>
+          <li>Free Code Camp</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== About Section ====== -->
+  <section id="about" class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">About Us</h2>
+      <div class="row">
+        <div id="mission" class="col-md-6 mb-4">
+          <h4>Mission Statement</h4>
+          <p>Our mission is to make education accessible and engaging for everyone, regardless of background or location.</p>
+        </div>
+        <div id="contact" class="col-md-6">
+          <h4>Contact Information</h4>
+          <p>Email: info@ReadUXLearningHub.com</p>
+          <p>Phone: +1 234 567 890</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
